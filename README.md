@@ -58,3 +58,7 @@ The series follows one naming pattern, so each new edition is a copy-and-number 
 5. Work on a branch called `edition-03-short-name` and commit it as “Add Edition 03: Name”.
 
 Edition 01’s cover uses a still from the Sony BRAVIA *Balls* campaign. Edition 02’s and Edition 03’s covers are editorial illustrations. Original advertisements and external video belong to their respective rights holders.
+
+## Link and image validation
+
+Run `python3 src/audit.py` after rebuilding and before publishing. Thumbnail URLs are fingerprinted from their image bytes so replacements refresh browser caches. See [AUDIT.md](AUDIT.md) for the 15 November 2026 audit and external verification limits.
